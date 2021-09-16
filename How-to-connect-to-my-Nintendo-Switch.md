@@ -1,0 +1,1 @@
+Switshot connects and  Wi-Fi 
