@@ -1,4 +1,4 @@
-Switshot connects and transfer your media on your Nintendo Switch through Wi-Fi. In operation, Switshot only need scan 1 QR code for establish connection, which less than official media-sending function. Here is how.
+Switshot connects and transfer your media on your Nintendo Switch through Wi-Fi. In operation, Switshot only need scan QR code one time for establish connection, which less than official media-sending function. Here is how.
 
 ## Select media you would like to transfer
 
