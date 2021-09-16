@@ -16,3 +16,16 @@ If you selected a screenshot, Nintendo Switch will ask you about “Only This On
 
 ## Connection between Switch and smartphone
 
+Next, Switch will show the QR code that include a Wi-Fi network information. Scan it with [Camera app](https://support.apple.com/en-us/HT208843) or system QR scanner on your iPhone.
+
+Note: Do not exit this screen in all transfer process.
+
+![](https://i.loli.net/2021/09/16/lQDj2y1wSVoUkHz.png)
+
+Then, launch Switshot app. You will see this screen on “Connection” tab. If you still see the screen indicates connection error, **turning mobile network off on your iPhone is recommanded**. 
+
+![](https://i.loli.net/2021/09/16/jJyfaqAhgvZwLVG.jpg)
+
+Tap “Transfer now”, then your media selected on your Switch will be transfered to the album inside Switshot.
+
+![](https://i.loli.net/2021/09/16/qIkQXKj1yWxF4rG.jpg)
