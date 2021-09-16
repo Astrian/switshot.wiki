@@ -6,7 +6,7 @@ First, select “Album” in home screen of your Nintendo Switch.
 
 ![](https://i.loli.net/2021/09/16/ogJxvRCPr8b2nOD.jpg)
 
-Select one piece of media you want to transfer, than select “Sharing and Editing”, then “Send to Smartphone”
+Select one piece of media you want to transfer, then select “Sharing and Editing” and “Send to Smartphone”
 
 ![](https://i.loli.net/2021/09/16/LtpRsoXQnh1eC7z.jpg)
 
