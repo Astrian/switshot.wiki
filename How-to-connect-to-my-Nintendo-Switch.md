@@ -14,7 +14,7 @@ If you selected a screenshot, Nintendo Switch will ask you about “Only This On
 
 ![](https://i.loli.net/2021/09/16/4aCVrxtTRIZpBM1.png)
 
-## Connection between Switch and smartphone
+## Establish connection and transfer
 
 Next, Switch will show the QR code that include a Wi-Fi network information. Scan it with [Camera app](https://support.apple.com/en-us/HT208843) or system QR scanner on your iPhone.
 
